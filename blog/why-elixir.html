@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Why Elixir. A runtime that gives the model math, data, and the web. Plus OTP.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://beamcore.dev/blog/why-elixir.html">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <title>Why Elixir — Beamcore</title>
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://beamcore.dev/blog/why-elixir.html">
+  <meta property="og:title" content="Why Elixir">
+  <meta property="og:description" content="A runtime that gives the model math, data, and the web. Plus OTP.">
+  <meta property="og:image" content="https://beamcore.dev/assets/img/beamcore-logo.png">
+</head>
+<body>
+  <nav>
+    <a href="../">Beamcore</a>
+    <a href="../agent.html">Agent</a>
+    <a href="./">Blog</a>
+  </nav>
+
+  <div class="container">
+    <span class="meta">2025-11-04</span>
+    <h1>Why Elixir</h1>
+
+    <p>An agent that writes code needs a runtime worth writing for. Ours is Elixir. Not a wrapper around Elixir — Elixir itself.</p>
+
+    <hr>
+
+    <h2>The runtime is the toolset</h2>
+    <p>When the model writes code instead of calling tools, the language becomes the capability surface. Elixir gives back math, database access, and web search as things you write, not things you request. The standard library is the toolset. It is large, it is documented, and the model already knows it.</p>
+
+    <h2>Processes are the unit of work</h2>
+    <p>Every Elixir program is a set of processes. Cheap to start, isolated by default, supervised when they fail. An agent that spawns a thousand tasks and lets them crash is a normal Elixir program. Concurrency is not an add-on. It is the default.</p>
+
+    <h2>OTP gives the network</h2>
+    <p>OTP is what turns a runtime into a system. Processes communicate. Nodes connect. Distribution is part of the language, not a library bolted on afterward. Orchestration across machines is a configuration detail.</p>
+
+    <h2>It runs anywhere</h2>
+    <p>Beam compiles to bytecode and runs on the same VM on every platform. The agent ships as a single pre-built binary. No interpreter to install, no toolchain to maintain.</p>
+
+    <hr>
+
+    <p>The model writes code. Elixir runs it. That is the whole design.</p>
+
+    <p><a href="./">← All posts</a></p>
+  </div>
+
+  <footer>
+    <a href="https://github.com/beamcore/agent">GitHub</a>
+  </footer>
+</body>
+</html>

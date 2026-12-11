@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://beamcore.dev/</loc>
+  </url>
+  <url>
+    <loc>https://beamcore.dev/agent.html</loc>
+  </url>
+  <url>
+    <loc>https://beamcore.dev/blog/</loc>
+  </url>
+  <url>
+    <loc>https://beamcore.dev/blog/zero-tools.html</loc>
+  </url>
+  <url>
+    <loc>https://beamcore.dev/blog/why-elixir.html</loc>
+  </url>
+</urlset>

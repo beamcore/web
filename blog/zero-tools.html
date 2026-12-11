@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zero tools. The model writes code, the runtime runs it. Why we removed tool selection entirely.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://beamcore.dev/blog/zero-tools.html">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <title>Zero tools — Beamcore</title>
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://beamcore.dev/blog/zero-tools.html">
+  <meta property="og:title" content="Zero tools">
+  <meta property="og:description" content="The model writes code, the runtime runs it. Why we removed tool selection entirely.">
+  <meta property="og:image" content="https://beamcore.dev/assets/img/beamcore-logo.png">
+</head>
+<body>
+  <nav>
+    <a href="../">Beamcore</a>
+    <a href="../agent.html">Agent</a>
+    <a href="./">Blog</a>
+  </nav>
+
+  <div class="container">
+    <span class="meta">2025-11-18</span>
+    <h1>Zero tools</h1>
+
+    <p>Most coding agents give the model a toolbox. Read file. Write file. Run command. Search. The model picks a tool, the harness runs it, the result comes back, and the loop continues. We removed the toolbox. The model writes Elixir code, and the runtime executes it.</p>
+
+    <hr>
+
+    <h2>The cost of choosing</h2>
+    <p>Tool selection is not free. Every step, the model spends tokens deciding which tool to call and how to shape its arguments. That decision is overhead. It adds latency, it adds errors, and it caps what the agent can do to the set of things the tools happen to support.</p>
+    <p>Code has no such cap. Anything expressible is expressible. A loop, a join, a parse, a retry — all of it in one block, instead of a dozen round trips.</p>
+
+    <h2>One interface</h2>
+    <p>With zero tools there is one interface: write code. The model already knows how to do that. No schema to memorize, no argument names to guess, no tool descriptions to parse. The prompt gets shorter and the behavior gets more predictable.</p>
+
+    <h2>Weaker models win too</h2>
+    <p>Tool selection is a skill, and weaker models are bad at it. They call the wrong tool, pass malformed arguments, and lose the thread. Writing code is a skill they already trained on for trillions of tokens. When the interface is code, small models punch above their weight. SOTA models write anything.</p>
+
+    <h2>The runtime does the work</h2>
+    <p>Zero tools only works if the runtime is capable. Ours is Elixir. Math, databases, web search, and process orchestration are native to it. The model does not need a web_search tool — it writes an HTTP call. It does not need a sql tool — it writes a query.</p>
+
+    <hr>
+
+    <p>Tools are an abstraction over code. We skipped the abstraction.</p>
+
+    <p><a href="./">← All posts</a></p>
+  </div>
+
+  <footer>
+    <a href="https://github.com/beamcore/agent">GitHub</a>
+  </footer>
+</body>
+</html>
